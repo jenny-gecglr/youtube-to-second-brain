@@ -1,14 +1,36 @@
 # YouTube to Second Brain
 
-![YouTube to Second Brain](assets/banner.jpg)
+<img src="assets/banner.jpg" alt="YouTube to Second Brain" width="770">
 
-> Learn from a YouTube channel without watching a single video. Pull the knowledge into your own second brain, keep your expensive model's usage low, and put it to work in your own life and business.
+**Learn from a YouTube channel without watching a single video.**
 
 *Claude Code skill*
+
+Pull the knowledge into your own second brain, keep your expensive model's usage low, and put it to work in your own life and business. NotebookLM reads the transcripts, a cheap model sorts the files, a script and your strong model check them, and nothing is written to your notes until you say yes.
+
+**Needs:** Claude Code, `yt-dlp`, the NotebookLM CLI (`nlm`) signed in to your own Google account, and a folder of markdown notes (an Obsidian vault works). Details in [Requirements](#requirements).
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-blueviolet)
 ![Approval first](https://img.shields.io/badge/notes%20written%20only%20after-your%20approval-brightgreen)
+
+## Try it in two steps
+
+This is a skill, with no script to run on its own. It needs a YouTube link and your NotebookLM sign-in, so the first real run happens inside Claude Code.
+
+1. Put the skill in your Claude skills folder:
+
+   ```bash
+   git clone https://github.com/jenny-gecglr/youtube-to-second-brain.git ~/.claude/skills/youtube-to-second-brain
+   ```
+
+2. Start Claude Code in your notes folder and ask:
+
+   ```text
+   Add this channel to my second brain: <channel link>
+   ```
+
+On the first run the skill checks `yt-dlp`, `nlm` and your NotebookLM sign-in, and asks before installing anything that is missing. You sign in to Google yourself. It then lists the videos, shows you the results and the check report, and asks before writing a single note. See the [example conversation](#example-conversation).
 
 **Contents:** [Why](#why-this-exists) · [Learn, store, apply](#learn-store-apply) · [What makes it different](#what-makes-it-different) · [How it works](#how-it-works) · [Who does what](#who-does-what) · [What you get](#what-you-get) · [Video selection](#video-selection-rules) · [Guardrails](#guardrails) · [Requirements](#requirements) · [Install](#install) · [Example prompts](#example-prompts) · [Example conversation](#example-conversation) · [FAQ](#faq) · [Limitations](#limitations) · [Credits](#credits) · [License](#license)
 
