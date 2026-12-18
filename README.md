@@ -4,6 +4,8 @@
 
 > Learn from a YouTube channel without watching a single video. Pull the knowledge into your own second brain, keep your expensive model's usage low, and put it to work in your own life and business.
 
+*Claude Code skill*
+
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-blueviolet)
 ![Approval first](https://img.shields.io/badge/notes%20written%20only%20after-your%20approval-brightgreen)
