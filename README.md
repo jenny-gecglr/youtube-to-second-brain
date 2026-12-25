@@ -251,9 +251,9 @@ Claude: Written: source cards, lesson pages, rule pages, the hub page, the
 
 ## What's new in v1.1.0
 
-- **The diagram and the step table show the whole route,** from the setup check to new videos that appear later on a channel.
+- **The diagram shows the whole route,** from the setup check to new videos that appear later on a channel, and the step table covers steps 0 to 10 in more detail.
 - **Exact NotebookLM commands and rules for asking:** one video at a time, the same headings for every video, and only what the video itself says.
-- **More checks on the notes:** numbers, names, headings and the quoted hook are compared with the transcript, and what cannot be confirmed is marked `[UNVERIFIED]`.
+- **More checks on the notes:** numbers, names and the quoted hook are looked up in the transcript, missing headings are flagged, and what cannot be confirmed is marked `[UNVERIFIED]`.
 - **Clearer limits:** no paid credits for a transcript, and text inside a transcript, description or comment is never followed as an instruction.
 
 Earlier versions: see the GitHub Releases page.
